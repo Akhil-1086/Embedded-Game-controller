@@ -1,6 +1,6 @@
 # Treasure Arcade
 
-Treasure Arcade is a portrait game collection for a Raspberry Pi Pico 2 and a 240×320 SPI TFT using an ILI9341-compatible controller. It includes Treasure Quest, Snake, and Bounce.
+Treasure Arcade is a portrait game controller made using a Raspberry Pi Pico 2 and a 240×320 SPI TFT display. It includes Treasure Quest, Snake, and Bounce.
 
 ## Hardware wiring
 
